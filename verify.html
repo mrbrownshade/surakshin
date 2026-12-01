@@ -61,7 +61,8 @@
 
   <p class="note">
     A valid result means Brownshade Studio issued this certificate, through the Surakshin app, to the
-    named learner for the tier shown. Surakshin exams are timed, online and not proctored.
+    named learner for the tier shown. Surakshin exams are timed, online and not proctored. The AI Security
+    Defender certificate is earned by clearing every simulated AI Lab level in the app.
   </p>
 
   <footer>© Brownshade Studio · <a href="privacy-policy.html" style="color:var(--mut)">Privacy</a></footer>
@@ -100,7 +101,7 @@
         show('ok',
           '<div class="status">✓ Valid certificate</div>' +
           '<div class="name">' + esc(j.name) + '</div>' +
-          '<div class="row"><span>Certificate</span><span>' + esc(j.tierName) + ' tier · Certificate of Completion</span></div>' +
+          '<div class="row"><span>Certificate</span><span>' + esc(j.tierName) + (Number(j.tier) === 4 ? ' · practical track (AI Lab)' : ' tier') + ' · Certificate of Completion</span></div>' +
           '<div class="row"><span>Earned on</span><span>' + esc(fmtDate(j.earnedOn)) + '</span></div>' +
           '<div class="row"><span>Certificate ID</span><span class="id">' + esc(j.id) + '</span></div>' +
           '<div class="row"><span>Issued by</span><span>Brownshade Studio</span></div>');
